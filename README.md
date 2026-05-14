@@ -5,14 +5,14 @@ Generate files with [Denote](https://github.com/protesilaos/denote) naming conve
 ## Quick Start
 
 ```bash
-npm install -g dengen
+npm install -g @zzzhizhia/dengen
 dengen
 ```
 
 Or run directly:
 
 ```bash
-npx dengen
+npx @zzzhizhia/dengen
 ```
 
 ## Usage
