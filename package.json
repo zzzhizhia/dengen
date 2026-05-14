@@ -1,0 +1,28 @@
+{
+  "name": "dengen",
+  "version": "1.0.0",
+  "description": "Generate files with Denote naming convention (YYYYMMDDTHHMMSS--title__tags.ext)",
+  "type": "module",
+  "bin": { "dengen": "./dist/index.mjs" },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "author": "zzzhizhi",
+  "repository": { "type": "git", "url": "https://github.com/zzzhizhia/dengen.git" },
+  "homepage": "https://github.com/zzzhizhia/dengen",
+  "packageManager": "pnpm@10.33.0",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@inquirer/prompts": "^7.6.1",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "tsup": "^8.5.1",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}
